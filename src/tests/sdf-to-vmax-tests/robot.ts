@@ -34,7 +34,7 @@ const leg = (side: string, s: number) => {
     extrude(polygon([[0.15, -0.105], [0.15, 0.13], [0.48, 0.095], [0.48, -0.085]]), { axis: "x", from: x - 0.3, to: x + 0.3 }),
   );
   const disc = cylinder([x + s * 0.09, 0.26, 0], [x + s * 0.12, 0.26, 0], 0.052, { round: 0.012 });
-  return part(`leg.${side}`, { pivot: [x, 0.63, 0] }, [
+  return part(`leg.${side}`, { pivot: [x, 0.63, 0], rotation: [["y", 6 * s]] }, [
     add("thigh", box([x - 0.075, 0.47, -0.065], [x + 0.075, 0.62, 0.06], { round: 0.02 }), plate(10 + s)),
     add("knee joint", cylinder([x - 0.07, 0.475, -0.01], [x + 0.07, 0.475, -0.01], 0.05), joint),
     add("ankle", cylinder([x - 0.075, 0.15, -0.015], [x + 0.075, 0.15, -0.015], 0.05), joint),
@@ -58,7 +58,7 @@ const forearm = (side: string, s: number) => {
     extrude(polygon([[0.745, -0.07], [0.745, 0.07], [0.575, 0.09], [0.575, -0.09]]), { axis: "x", from: x - 0.3, to: x + 0.3 }),
   );
   const fingers = [0.24, 0.27, 0.3].map((at) => box([s * at, 0.455, 0.052], [s * (at + 0.01), 0.515, 0.07]));
-  return part(`forearm.${side}`, { pivot: [x, 0.755, 0] }, [
+  return part(`forearm.${side}`, { pivot: [x, 0.755, 0], rotation: [["x", -12]] }, [
     add("elbow", cylinder([x - 0.04, 0.755, 0], [x + 0.04, 0.755, 0], 0.044), joint),
     add("forearm", shape, armor(70 + s)),
     paint("cuff seam", intersect(shape, slab("y", 0.665, 0.67)), seam),
@@ -79,7 +79,7 @@ const arm = (side: string, s: number) => {
     polygon(flip(s, [[0.17, 0.95], [0.3, 0.95], [0.27, 1.03], [0.17, 1.03]])),
     "z", -0.085, 0.085, 0.015,
   );
-  return part(`arm.${side}`, { pivot: [s * 0.2, 0.93, 0] }, [
+  return part(`arm.${side}`, { pivot: [s * 0.2, 0.93, 0], rotation: [["z", 9 * s]] }, [
     add("upper arm", box([s * 0.235, 0.76, -0.045], [s * 0.315, 0.87, 0.045], { round: 0.015 }), plate(100 + s)),
     add("pauldron", pauldron, armor(110 + s)),
     add("pauldron cap", cap, armor(120 + s)),

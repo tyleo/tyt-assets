@@ -4,7 +4,7 @@
 
 ### sdf-to-vmax-tests
 
-SDF models written in the sdfj builder's TypeScript, each beside the Voxel Max file it produced. A `.vmax` came from `vxl sdf-doc build --library materials`, `vxl sdf-doc voxelize` at the model's voxel size, and `vxl vox-doc to vmax`, then had its parts posed and its root scale set to 1, which no `.ts` records.
+SDF models written in the sdfj builder's TypeScript, each beside the Voxel Max file it produced. A `.vmax` came from `vxl sdf-doc build --library materials`, `vxl sdf-doc voxelize` at the model's voxel size, `vxl node set scale --scale 1 1 1` on the root node, and `vxl vox-doc to vmax`. Each `.ts` holds its parts' poses as `rotation` options. lantern.vmax and table.vmax had their root scale set to 1 by hand instead.
 
 **Models**:
 

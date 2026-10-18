@@ -50,7 +50,7 @@ const chest = part("chest", { offset: [0.65, 0.04, 0.65] }, [
   add("coins", box([-0.22, 0.03, -0.13], [0.22, 0.24, 0.13]), speckle(mat.gold, [shades(mat.gold, { count: 3, spread: 0.1 })[2]], { density: 0.3, seed: 5 })),
   paint("straps", strapSkin(box([-0.19, -0.01, -0.17], [-0.15, 0.33, 0.17]).mirror("x")), mat.iron),
   paint("corners", strapSkin(boxFrame([-0.25, 0, -0.16], [0.25, 0.32, 0.16], 0.02)), mat.iron),
-  part("lid", { pivot: hinge }, [
+  part("lid", { pivot: hinge, rotation: [["x", -70]] }, [
     add("lid", box([-0.25, 0.32, -0.16], [0.25, 0.4, 0.16]), walnut("x", 31)),
     paint("lid straps", box([-0.19, 0.31, -0.17], [-0.15, 0.41, 0.17]).mirror("x"), mat.iron),
   ]),
