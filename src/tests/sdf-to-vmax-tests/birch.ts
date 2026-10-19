@@ -544,7 +544,7 @@ const rocks = part("rocks", {}, [
   add("rock.0", ellipsoid([0.62, 0.0825, 0.48], [0.13, 0.0910, 0.1170]).displace({ amplitude: 0.02, scale: 0.06, seed: 20 }), noise(shades(mat.stone, { count: 3 }), { scale: 0.05, seed: 0 })),
   add("rock.1", ellipsoid([0.78, 0.0700, 0.3], [0.08, 0.0560, 0.0720]).displace({ amplitude: 0.02, scale: 0.06, seed: 21 }), noise(shades(mat.stone, { count: 3 }), { scale: 0.05, seed: 1 })),
   add("rock.2", ellipsoid([-0.7, 0.0775, -0.55], [0.11, 0.0770, 0.0990]).displace({ amplitude: 0.02, scale: 0.06, seed: 22 }), noise(shades(mat.stone, { count: 3 }), { scale: 0.05, seed: 2 })),
-  coat("moss", mat.moss, { sides: ["+y"], depth: 2 }),
+  coat("moss", mat.moss, 0.025, { sides: ["+y"] }),
 ]);
 const mushrooms = part("mushrooms", {}, [
   add("stem.0", cylinder([0.26, 0.05, 0.2], [0.26, 0.1100, 0.2], 0.013), fleck),
