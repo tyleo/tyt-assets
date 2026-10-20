@@ -1,7 +1,7 @@
 // A walnut side table facing +z with three sapphires set in its front apron,
 // sized for --voxel-size 0.025. Building each board around the origin and
 // moving it into place centers its grain.
-const walnut = (axis: Axis, seed: number) => grain(mat.walnut, { axis, seed });
+const walnut = (axis: Axis, seed: number) => grain(mat.walnut, 0.05, { axis, seed });
 
 const leg = lathe([
   [0.0375, 0],

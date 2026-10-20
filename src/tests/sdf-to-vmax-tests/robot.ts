@@ -9,8 +9,8 @@ const eyeCore = material({ baseColor: "#C4F6FF", emissiveColor: "#C4F6FF", emiss
 const pack = material({ baseColor: "#2B2D31", roughness: 0.6 });
 const bolt = material({ baseColor: "#50545A", roughness: 0.6 });
 
-const armor = (seed: number) => noise(shades(yellow, { count: 3, spread: 0.025 }), { scale: 0.05, seed });
-const plate = (seed: number) => noise(shades(cream, { count: 3, spread: 0.025 }), { scale: 0.05, seed });
+const armor = (seed: number) => noise(shades(yellow, { count: 3, spread: 0.025 }), 0.05, { seed });
+const plate = (seed: number) => noise(shades(cream, { count: 3, spread: 0.025 }), 0.05, { seed });
 
 const flip = (s: number, points: Vec2[]): Vec2[] => points.map(([x, y]) => [s * x, y]);
 const slab = (axis: Axis, from: number, to: number) => {
