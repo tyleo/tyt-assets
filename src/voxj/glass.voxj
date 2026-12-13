@@ -90,7 +90,8 @@
           "childObjects": [0]
         }
       ],
-      "rootNodes": [0]
+      "rootNodes": [0],
+      "animations": []
     }
   }
 }
