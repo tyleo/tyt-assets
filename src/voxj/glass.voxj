@@ -79,6 +79,7 @@
       ],
       "nodes": [
         {
+          "kind": "node",
           "name": "glass",
           "transform": {
             "position": [0, 0, 0],
